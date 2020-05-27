@@ -1,0 +1,11 @@
+# The LAVA Project
+
+In the Summer of 2020, the Computer Science Department at Stern College of Yeshiva University started the
+Laboratory for Algorithm Visualization and Animation or _LAVA_.  This wiki was set up to help organize and
+document the work of the team.
+
+* [Source code repostiory](https://github.com/JMCanning78/datastructures-visualization)
+* [Current issues](https://github.com/JMCanning78/datastructures-visualization/issues) 
+* [Project status kanban board](https://github.com/JMCanning78/datastructures-visualization/projects/1)
+* [Slack discussion channel](https://app.slack.com/client/TBD)
+* [Google Group page for all the Summer 2020 Stern CS projects](https://groups.google.com/forum/#!forum/stern-cs-summer-2020/)
