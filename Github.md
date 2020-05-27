@@ -1,6 +1,6 @@
 # Using Github
 
-[Github](www.github.com) is the website used by millions of developers to store and manage their open source programming projects.  It uses a source code control tool called `git` that became the tool of choice for the developers of the Linux operating system.  One of its key features is the distributed nature of the repositories.  While github.com maintains a copy of these repositories, every developer gets their own, complete copy including all the history of changes, in their local copy (or copies) of the repository.
+[Github](http://www.github.com) is the website used by millions of developers to store and manage their open source programming projects.  It uses a source code control tool called `git` that became the tool of choice for the developers of the Linux operating system.  One of its key features is the distributed nature of the repositories.  While github.com maintains a copy of these repositories, every developer gets their own, complete copy including all the history of changes, in their local copy (or copies) of the repository.
 
 The `git` command line tool is incredibly powerful, and not surprisingly, incredibly complex.  It was invented by software geeks for use by software geeks.  There is some documentation about it at [https://git-scm.com/doc](https://git-scm.com/doc).  There are many tutorials on how to get started with git.  Add your favorites here:
 
