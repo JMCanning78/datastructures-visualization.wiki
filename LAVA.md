@@ -9,3 +9,4 @@ document the work of the team.
 * [Project status kanban board](https://github.com/JMCanning78/datastructures-visualization/projects/1)
 * [Slack discussion channel](https://app.slack.com/client/TBD)
 * [Google Group page for all the Summer 2020 Stern CS projects](https://groups.google.com/forum/#!forum/stern-cs-summer-2020/)
+* Zip archive of [Lafore's Java applets](https://drive.google.com/open?id=1euEgWD0IIae3ag6O_fubPJKI55SrKrtF)
