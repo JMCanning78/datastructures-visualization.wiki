@@ -11,3 +11,6 @@ document the work of the team.
 * [Google Group page for all the Summer 2020 Stern CS projects](https://groups.google.com/forum/#!forum/stern-cs-summer-2020/)
 * [Visualization module catalog](https://drive.google.com/file/d/1D7WW908-mje--s4CAyRji3X0qZYoNJnP/view?usp=sharing) for new book
 * Zip archive of [Lafore's Java applets](https://drive.google.com/open?id=1euEgWD0IIae3ag6O_fubPJKI55SrKrtF)
+* Textbook preview materials from the Spring 2020 COMP 1320C Data Structures course:
+  * [Chapters](https://drive.google.com/open?id=1MvwSCRXKqiHdcQkiUYdVyWSQwbwa4q-u)
+  * [Example Code](https://drive.google.com/open?id=1O4Tlqva9wERJXsFTPUVrlXsIS_Nu5NNW)
