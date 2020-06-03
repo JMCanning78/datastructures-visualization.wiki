@@ -9,6 +9,6 @@ The initial motivation for this repository was to develop a set of visualization
 ## Resources
 * [Tkinter](Tkinter)
 * [Github](Github)
-* [LAVA Project](LAVA)
+* [LAVA Project](LAVA-Project)
 
 ***
