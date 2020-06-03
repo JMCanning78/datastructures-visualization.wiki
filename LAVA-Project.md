@@ -7,7 +7,7 @@ document the work of the team.
 * [Source code repostiory](https://github.com/JMCanning78/datastructures-visualization)
 * [Current issues](https://github.com/JMCanning78/datastructures-visualization/issues) 
 * [Project status kanban board](https://github.com/JMCanning78/datastructures-visualization/projects/1)
-* [Slack discussion channel](https://app.slack.com/client/TBD)
+* [Slack workspace for this project](https://app.slack.com/client/TBD)
 * [Google Group page for all the Summer 2020 Stern CS projects](https://groups.google.com/forum/#!forum/stern-cs-summer-2020/)
 * [Visualization module catalog](https://drive.google.com/file/d/1D7WW908-mje--s4CAyRji3X0qZYoNJnP/view?usp=sharing) for new book
 * Zip archive of [Lafore's Java applets](https://drive.google.com/open?id=1euEgWD0IIae3ag6O_fubPJKI55SrKrtF)
