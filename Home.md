@@ -10,11 +10,6 @@ The initial motivation for this repository was to develop a set of visualization
 * [Tkinter](Tkinter)
 * [Github](Github)
 * [LAVA Project](LAVA-Project)
-
-***
-
-## Calendar
-
-Add the Stern [LAVA Team Calendar](https://calendar.google.com/calendar?cid=bmU0MGIyN282djE5NXI0ZG1xaWd2MTFjc2NAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) to your Google Calendar.
+* Add the Stern [LAVA Team Calendar](https://calendar.google.com/calendar?cid=bmU0MGIyN282djE5NXI0ZG1xaWd2MTFjc2NAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) to your Google Calendar.
 
 ***
