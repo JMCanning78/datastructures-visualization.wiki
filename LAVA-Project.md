@@ -6,7 +6,6 @@ document the work of the team.
 
 * [Source code repostiory](https://github.com/JMCanning78/datastructures-visualization)
 * [Current issues](https://github.com/JMCanning78/datastructures-visualization/issues) 
-* [Project status kanban board](https://github.com/JMCanning78/datastructures-visualization/projects/1)
 * The Slack workspace for this project is https://sternlava.slack.com
 * [Google Group page](https://groups.google.com/forum/#!forum/stern-cs-summer-2020/) and [shared Google Drive](https://drive.google.com/drive/folders/1fDxQNpY9rD9AES0fpUpJJlKngYinS5M9) for all the Summer 2020 Stern CS projects
 * [Visualization module catalog](https://drive.google.com/file/d/1D7WW908-mje--s4CAyRji3X0qZYoNJnP/view?usp=sharing) for new book
