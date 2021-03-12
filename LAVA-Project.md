@@ -13,4 +13,4 @@ document the work of the team.
 * Textbook preview materials from the Spring 2020 COMP 1320C Data Structures course:
   * [Chapters](https://drive.google.com/open?id=1MvwSCRXKqiHdcQkiUYdVyWSQwbwa4q-u)
   * [Example Code](https://drive.google.com/open?id=1O4Tlqva9wERJXsFTPUVrlXsIS_Nu5NNW)
-* Some information on the design and special features of [The `VisualizationApp` class](https://github.com/JMCanning78/datastructures-visualization/wiki/The-VisualizationApp-Class/)
+* Some information on the design and special features of [The `VisualizationApp` class](https://github.com/JMCanning78/datastructures-visualization/wiki/The-VisualizationApp-class/)
