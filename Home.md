@@ -2,7 +2,7 @@
 
 Welcome to our wiki!  This is the place to find information about how to participate in the development of visualizations of data structures.
 
-The initial motivation for this repository was to develop a set of visualizations for a textbook: [_Data Structures and Algorithms in Python_](https://datatructures.live).  We hope that it will grow beyond that to be a place where even more data structures are explained visually, so that all developers can understand how they work.
+The initial motivation for this repository was to develop a set of visualizations for the textbook: [_Data Structures and Algorithms in Python_](https://datatructures.live).  We hope that it will grow beyond that to be a place where even more data structures are explained visually, so that all developers can understand how they work.
 
 ***
 
