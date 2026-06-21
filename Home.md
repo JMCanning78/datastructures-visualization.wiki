@@ -7,7 +7,7 @@ The initial motivation for this repository was to develop a set of visualization
 ***
 
 ## Resources
-* Book website [https://datatructures.live](https://datatructures.live)
+* Book website [https://datastructures.live](https://datastructures.live)
 * [Tkinter](Tkinter)
 * [Github](Github)
 * [LAVA Project](LAVA-Project)
